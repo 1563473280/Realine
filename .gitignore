@@ -1,0 +1,37 @@
+# Python / PyInstaller
+__pycache__/
+*.py[cod]
+build/
+dist/
+release/
+_app.py
+*.spec
+
+# Packaged desktop artifacts
+*.exe
+*.zip
+output/
+
+# Godot local cache and exported builds
+godot_rline/.godot/
+godot_rline/.pyinstaller*/
+godot_rline/bin/
+godot_rline/bin_lean/
+godot_rline/bin_audio_bridge/
+godot_rline/builds/
+
+# Local state and secrets
+secrets.json
+state.json
+*.local
+*.env
+.env*
+
+# Raw third-party inspection bundles kept out of source control
+research/rika-visual-inspection/index-*.js
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

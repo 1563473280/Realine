@@ -1,0 +1,194 @@
+{
+  "asset": "companion_glyph",
+  "endpoint": "generate",
+  "fallback_animation": true,
+  "prompt": "Minimal non-humanoid companion glyph for a quiet writing app named R!line. Abstract single-line presence, small halo arc, tiny exclamation spark, calm humane technology, centered native pixel art icon, readable at 32px, cream graphite silver with halo cyan and bianchi blue accents. No readable letters, no fake UI text, no anime face, no chibi mascot, no cyberpunk neon, no black void background, no gradients, no glossy 3D, no photorealism, no soft blur, no huge outline, no clutter.",
+  "params": {
+    "pixel_size": "128",
+    "style": "Retro",
+    "body_type": "Non-humanoid",
+    "domain_color": [
+      "#F8F2E8",
+      "#303437",
+      "#9AAAAB",
+      "#8FEFF2",
+      "#33D6F2"
+    ]
+  },
+  "request_result": {
+    "gen_id": "33b1da34-26ad-47f9-832a-b34b036cfdc5"
+  },
+  "gen_id": "33b1da34-26ad-47f9-832a-b34b036cfdc5",
+  "job": {
+    "gen_id": "33b1da34-26ad-47f9-832a-b34b036cfdc5",
+    "job_type": "animation",
+    "status": "succeeded",
+    "input_params": {
+      "length": 17,
+      "prompt": "Minimal non-humanoid companion glyph for a quiet writing app named R!line. Abstract single-line presence, small halo arc, tiny exclamation spark, calm humane technology, centered native pixel art icon, readable at 32px, cream graphite silver with halo cyan and bianchi blue accents. No readable letters, no fake UI text, no anime face, no chibi mascot, no cyberpunk neon, no black void background, no gradients, no glossy 3D, no photorealism, no soft blur, no huge outline, no clutter. Static icon candidate, almost no motion, preserve silhouette, centered on a plain cream background.",
+      "bg_color": "#F8F2E8",
+      "pixel_size": "128",
+      "motion_type": "idle",
+      "scale_factor": 6,
+      "strength_low": 0.45,
+      "strength_high": 0.55,
+      "use_end_image": true
+    },
+    "output_params": null,
+    "created_at": "2026-07-01T12:49:42.507242+00:00",
+    "updated_at": null,
+    "input_images": [
+      {
+        "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/33b1da34-26ad-47f9-832a-b34b036cfdc5/in_0.png",
+        "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/33b1da34-26ad-47f9-832a-b34b036cfdc5/in_0.png"
+      },
+      {
+        "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/33b1da34-26ad-47f9-832a-b34b036cfdc5/in_1.png",
+        "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/33b1da34-26ad-47f9-832a-b34b036cfdc5/in_1.png"
+      }
+    ],
+    "output_images": [
+      {
+        "key": "users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/33b1da34-26ad-47f9-832a-b34b036cfdc5/out_0.png",
+        "url": "https://cdn.rika-ai.com/users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/33b1da34-26ad-47f9-832a-b34b036cfdc5/out_0.png"
+      }
+    ],
+    "persist_images": false,
+    "liked": null,
+    "error": null
+  },
+  "downloaded_outputs": [
+    {
+      "url": "https://cdn.rika-ai.com/users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/33b1da34-26ad-47f9-832a-b34b036cfdc5/out_0.png",
+      "sheet": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\sheet_1.png",
+      "frames": [
+        "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\frames\\frame_01.png",
+        "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\frames\\frame_02.png",
+        "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\frames\\frame_03.png",
+        "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\frames\\frame_04.png",
+        "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\frames\\frame_05.png",
+        "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\frames\\frame_06.png",
+        "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\frames\\frame_07.png",
+        "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\frames\\frame_08.png"
+      ],
+      "selected_frame": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\frames\\frame_04.png",
+      "original": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\original_1.png",
+      "postprocess": {
+        "original": {
+          "size": [
+            128,
+            128
+          ],
+          "mode": "RGBA",
+          "has_alpha": true,
+          "alpha_bbox": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "transparent_pixels": 0,
+          "unique_colors": 54
+        },
+        "variants": {
+          "t24": {
+            "path": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\transparent_t24.png",
+            "preview_cream": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\preview_t24_cream.png",
+            "preview_checker": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\preview_t24_checker.png",
+            "cleanup": {
+              "removed_pixels": 14877,
+              "edge_colors": [
+                [
+                  248,
+                  240,
+                  224
+                ]
+              ],
+              "threshold": 24
+            },
+            "stats": {
+              "size": [
+                128,
+                128
+              ],
+              "mode": "RGBA",
+              "has_alpha": true,
+              "alpha_bbox": [
+                27,
+                30,
+                99,
+                90
+              ],
+              "transparent_pixels": 14877,
+              "unique_colors": 36
+            }
+          },
+          "t34": {
+            "path": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\transparent_t34.png",
+            "preview_cream": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\preview_t34_cream.png",
+            "preview_checker": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\preview_t34_checker.png",
+            "cleanup": {
+              "removed_pixels": 14877,
+              "edge_colors": [
+                [
+                  248,
+                  240,
+                  224
+                ]
+              ],
+              "threshold": 34
+            },
+            "stats": {
+              "size": [
+                128,
+                128
+              ],
+              "mode": "RGBA",
+              "has_alpha": true,
+              "alpha_bbox": [
+                27,
+                30,
+                99,
+                90
+              ],
+              "transparent_pixels": 14877,
+              "unique_colors": 36
+            }
+          },
+          "t48": {
+            "path": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\transparent_t48.png",
+            "preview_cream": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\preview_t48_cream.png",
+            "preview_checker": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\companion_glyph\\preview_t48_checker.png",
+            "cleanup": {
+              "removed_pixels": 14877,
+              "edge_colors": [
+                [
+                  248,
+                  240,
+                  224
+                ]
+              ],
+              "threshold": 48
+            },
+            "stats": {
+              "size": [
+                128,
+                128
+              ],
+              "mode": "RGBA",
+              "has_alpha": true,
+              "alpha_bbox": [
+                27,
+                30,
+                99,
+                90
+              ],
+              "transparent_pixels": 14877,
+              "unique_colors": 36
+            }
+          }
+        }
+      }
+    }
+  ]
+}

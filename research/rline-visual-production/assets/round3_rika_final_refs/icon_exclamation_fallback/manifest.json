@@ -1,0 +1,46 @@
+{
+  "name": "icon_exclamation_fallback",
+  "gen_id": "455b32a6-8528-4def-89e0-0dfc73d15124",
+  "request": {
+    "gen_id": "455b32a6-8528-4def-89e0-0dfc73d15124"
+  },
+  "dir": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\research\\rline-visual-production\\assets\\round3_rika_final_refs\\icon_exclamation_fallback",
+  "job": {
+    "gen_id": "455b32a6-8528-4def-89e0-0dfc73d15124",
+    "job_type": "animation",
+    "status": "succeeded",
+    "input_params": {
+      "length": 17,
+      "prompt": "native pixel art tiny R line exclamation fallback icon, cyan exclamation and small halo fragment on cream tile, readable at 16 and 32 pixels, no face, negative: no readable letters, no mascot, no anime, no cyberpunk, no neon bloom, no pixel font, no fake UI text, no black background, no gradients, no glossy 3D, no blur, no decorative wallpaper, no celebration effect",
+      "pixel_size": "128",
+      "motion_type": "idle",
+      "scale_factor": 6,
+      "use_end_image": true
+    },
+    "output_params": null,
+    "created_at": "2026-07-01T18:52:04.546574+00:00",
+    "updated_at": null,
+    "input_images": [
+      {
+        "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/455b32a6-8528-4def-89e0-0dfc73d15124/in_0.png",
+        "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/455b32a6-8528-4def-89e0-0dfc73d15124/in_0.png"
+      },
+      {
+        "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/455b32a6-8528-4def-89e0-0dfc73d15124/in_1.png",
+        "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/455b32a6-8528-4def-89e0-0dfc73d15124/in_1.png"
+      }
+    ],
+    "output_images": [
+      {
+        "key": "users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/455b32a6-8528-4def-89e0-0dfc73d15124/out_0.png",
+        "url": "https://cdn.rika-ai.com/users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/455b32a6-8528-4def-89e0-0dfc73d15124/out_0.png"
+      }
+    ],
+    "persist_images": false,
+    "liked": null,
+    "error": null
+  },
+  "downloaded_outputs": [
+    "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\research\\rline-visual-production\\assets\\round3_rika_final_refs\\icon_exclamation_fallback\\rika_output_1.png"
+  ]
+}

@@ -1,0 +1,22 @@
+; Engine configuration file.
+; Open with Godot 4.6+.
+
+config_version=5
+
+[application]
+
+config/name="R!line"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.6")
+config/icon="res://assets/brand/rline-icon-256.png"
+
+[display]
+
+window/size/viewport_width=1400
+window/size/viewport_height=820
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"

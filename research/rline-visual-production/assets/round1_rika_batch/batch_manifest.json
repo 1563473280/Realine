@@ -1,0 +1,97 @@
+{
+  "jobs": [
+    {
+      "name": "capture_glint",
+      "gen_id": "a6db3998-0a82-4ba7-8eed-7d4771620992",
+      "request": {
+        "gen_id": "a6db3998-0a82-4ba7-8eed-7d4771620992"
+      },
+      "dir": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\research\\rline-visual-production\\assets\\round1_rika_batch\\capture_glint",
+      "job": {
+        "gen_id": "a6db3998-0a82-4ba7-8eed-7d4771620992",
+        "job_type": "animation",
+        "status": "succeeded",
+        "input_params": {
+          "length": 17,
+          "prompt": "native pixel art capture glint for fleeting idea saved into margin scratch, tiny paper corner, one blue confirmation pixel, calm humane writing software, minimal, negative: no readable letters, no mascot, no anime, no cyberpunk, no neon bloom, no pixel font, no fake UI text, no black background, no gradients, no glossy 3D, no blur, no decorative wallpaper, no celebration effect",
+          "pixel_size": "128",
+          "motion_type": "idle",
+          "scale_factor": 6,
+          "use_end_image": true
+        },
+        "output_params": null,
+        "created_at": "2026-07-01T17:15:36.704969+00:00",
+        "updated_at": null,
+        "input_images": [
+          {
+            "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a6db3998-0a82-4ba7-8eed-7d4771620992/in_0.png",
+            "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a6db3998-0a82-4ba7-8eed-7d4771620992/in_0.png"
+          },
+          {
+            "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a6db3998-0a82-4ba7-8eed-7d4771620992/in_1.png",
+            "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a6db3998-0a82-4ba7-8eed-7d4771620992/in_1.png"
+          }
+        ],
+        "output_images": [
+          {
+            "key": "users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a6db3998-0a82-4ba7-8eed-7d4771620992/out_0.png",
+            "url": "https://cdn.rika-ai.com/users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a6db3998-0a82-4ba7-8eed-7d4771620992/out_0.png"
+          }
+        ],
+        "persist_images": false,
+        "liked": null,
+        "error": null
+      },
+      "downloaded_outputs": [
+        "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\research\\rline-visual-production\\assets\\round1_rika_batch\\capture_glint\\rika_output_1.png"
+      ]
+    },
+    {
+      "name": "recovery_thread",
+      "gen_id": "a2cb5111-9084-4110-9add-4505ea13f300",
+      "request": {
+        "gen_id": "a2cb5111-9084-4110-9add-4505ea13f300"
+      },
+      "dir": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\research\\rline-visual-production\\assets\\round1_rika_batch\\recovery_thread",
+      "job": {
+        "gen_id": "a2cb5111-9084-4110-9add-4505ea13f300",
+        "job_type": "animation",
+        "status": "succeeded",
+        "input_params": {
+          "length": 17,
+          "prompt": "native pixel art recovery thread mark, quiet undo and restore state for writing app, graphite thread, silver archive notch, small cyan path, no warning icon, negative: no readable letters, no mascot, no anime, no cyberpunk, no neon bloom, no pixel font, no fake UI text, no black background, no gradients, no glossy 3D, no blur, no decorative wallpaper, no celebration effect",
+          "pixel_size": "128",
+          "motion_type": "idle",
+          "scale_factor": 6,
+          "use_end_image": true
+        },
+        "output_params": null,
+        "created_at": "2026-07-01T17:16:54.567459+00:00",
+        "updated_at": null,
+        "input_images": [
+          {
+            "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a2cb5111-9084-4110-9add-4505ea13f300/in_0.png",
+            "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a2cb5111-9084-4110-9add-4505ea13f300/in_0.png"
+          },
+          {
+            "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a2cb5111-9084-4110-9add-4505ea13f300/in_1.png",
+            "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a2cb5111-9084-4110-9add-4505ea13f300/in_1.png"
+          }
+        ],
+        "output_images": [
+          {
+            "key": "users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a2cb5111-9084-4110-9add-4505ea13f300/out_0.png",
+            "url": "https://cdn.rika-ai.com/users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/a2cb5111-9084-4110-9add-4505ea13f300/out_0.png"
+          }
+        ],
+        "persist_images": false,
+        "liked": null,
+        "error": null
+      },
+      "downloaded_outputs": [
+        "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\research\\rline-visual-production\\assets\\round1_rika_batch\\recovery_thread\\rika_output_1.png"
+      ]
+    }
+  ],
+  "contact_sheet": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\research\\rline-visual-production\\assets\\round1_rika_batch\\rika_round1_contact_sheet.png"
+}

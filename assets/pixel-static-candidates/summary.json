@@ -1,0 +1,215 @@
+{
+  "processed": [
+    {
+      "asset": "format_tab_badge",
+      "endpoint": "generate",
+      "fallback_animation": true,
+      "prompt": "Minimal blank document-format tab badge for a keyboard-first writing app. Small cream tab, graphite edge, four tiny abstract square indicators for different writing modes, halo cyan and bianchi blue used sparingly. No readable letters, no fake UI text, no anime face, no chibi mascot, no cyberpunk neon, no black void background, no gradients, no glossy 3D, no photorealism, no soft blur, no huge outline, no clutter.",
+      "params": {
+        "pixel_size": "128",
+        "style": "Retro",
+        "body_type": null,
+        "domain_color": [
+          "#F8F2E8",
+          "#303437",
+          "#9AAAAB",
+          "#8FEFF2",
+          "#33D6F2"
+        ]
+      },
+      "request_result": {
+        "gen_id": "70615da6-f2f1-4445-b7c8-e2032203a377"
+      },
+      "gen_id": "70615da6-f2f1-4445-b7c8-e2032203a377",
+      "job": {
+        "gen_id": "70615da6-f2f1-4445-b7c8-e2032203a377",
+        "job_type": "animation",
+        "status": "succeeded",
+        "input_params": {
+          "length": 17,
+          "prompt": "Minimal blank document-format tab badge for a keyboard-first writing app. Small cream tab, graphite edge, four tiny abstract square indicators for different writing modes, halo cyan and bianchi blue used sparingly. No readable letters, no fake UI text, no anime face, no chibi mascot, no cyberpunk neon, no black void background, no gradients, no glossy 3D, no photorealism, no soft blur, no huge outline, no clutter. Static icon candidate, almost no motion, preserve silhouette, centered on a plain cream background.",
+          "bg_color": "#F8F2E8",
+          "pixel_size": "128",
+          "motion_type": "idle",
+          "scale_factor": 6,
+          "strength_low": 0.45,
+          "strength_high": 0.55,
+          "use_end_image": true
+        },
+        "output_params": null,
+        "created_at": "2026-07-01T12:51:57.109843+00:00",
+        "updated_at": null,
+        "input_images": [
+          {
+            "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/70615da6-f2f1-4445-b7c8-e2032203a377/in_0.png",
+            "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/70615da6-f2f1-4445-b7c8-e2032203a377/in_0.png"
+          },
+          {
+            "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/70615da6-f2f1-4445-b7c8-e2032203a377/in_1.png",
+            "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/70615da6-f2f1-4445-b7c8-e2032203a377/in_1.png"
+          }
+        ],
+        "output_images": [
+          {
+            "key": "users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/70615da6-f2f1-4445-b7c8-e2032203a377/out_0.png",
+            "url": "https://cdn.rika-ai.com/users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/70615da6-f2f1-4445-b7c8-e2032203a377/out_0.png"
+          }
+        ],
+        "persist_images": false,
+        "liked": null,
+        "error": null
+      },
+      "downloaded_outputs": [
+        {
+          "url": "https://cdn.rika-ai.com/users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/70615da6-f2f1-4445-b7c8-e2032203a377/out_0.png",
+          "sheet": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\sheet_1.png",
+          "frames": [
+            "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\frames\\frame_01.png",
+            "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\frames\\frame_02.png",
+            "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\frames\\frame_03.png",
+            "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\frames\\frame_04.png",
+            "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\frames\\frame_05.png",
+            "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\frames\\frame_06.png",
+            "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\frames\\frame_07.png",
+            "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\frames\\frame_08.png"
+          ],
+          "selected_frame": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\frames\\frame_04.png",
+          "original": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\original_1.png",
+          "postprocess": {
+            "original": {
+              "size": [
+                128,
+                128
+              ],
+              "mode": "RGBA",
+              "has_alpha": true,
+              "alpha_bbox": [
+                0,
+                0,
+                128,
+                128
+              ],
+              "transparent_pixels": 0,
+              "unique_colors": 50
+            },
+            "variants": {
+              "t24": {
+                "path": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\transparent_t24.png",
+                "preview_cream": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\preview_t24_cream.png",
+                "preview_checker": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\preview_t24_checker.png",
+                "cleanup": {
+                  "removed_pixels": 15257,
+                  "edge_colors": [
+                    [
+                      248,
+                      240,
+                      224
+                    ],
+                    [
+                      248,
+                      240,
+                      232
+                    ]
+                  ],
+                  "threshold": 24
+                },
+                "stats": {
+                  "size": [
+                    128,
+                    128
+                  ],
+                  "mode": "RGBA",
+                  "has_alpha": true,
+                  "alpha_bbox": [
+                    34,
+                    34,
+                    92,
+                    89
+                  ],
+                  "transparent_pixels": 15257,
+                  "unique_colors": 41
+                }
+              },
+              "t34": {
+                "path": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\transparent_t34.png",
+                "preview_cream": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\preview_t34_cream.png",
+                "preview_checker": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\preview_t34_checker.png",
+                "cleanup": {
+                  "removed_pixels": 15257,
+                  "edge_colors": [
+                    [
+                      248,
+                      240,
+                      224
+                    ],
+                    [
+                      248,
+                      240,
+                      232
+                    ]
+                  ],
+                  "threshold": 34
+                },
+                "stats": {
+                  "size": [
+                    128,
+                    128
+                  ],
+                  "mode": "RGBA",
+                  "has_alpha": true,
+                  "alpha_bbox": [
+                    34,
+                    34,
+                    92,
+                    89
+                  ],
+                  "transparent_pixels": 15257,
+                  "unique_colors": 41
+                }
+              },
+              "t48": {
+                "path": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\transparent_t48.png",
+                "preview_cream": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\preview_t48_cream.png",
+                "preview_checker": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\format_tab_badge\\preview_t48_checker.png",
+                "cleanup": {
+                  "removed_pixels": 15257,
+                  "edge_colors": [
+                    [
+                      248,
+                      240,
+                      224
+                    ],
+                    [
+                      248,
+                      240,
+                      232
+                    ]
+                  ],
+                  "threshold": 48
+                },
+                "stats": {
+                  "size": [
+                    128,
+                    128
+                  ],
+                  "mode": "RGBA",
+                  "has_alpha": true,
+                  "alpha_bbox": [
+                    34,
+                    34,
+                    92,
+                    89
+                  ],
+                  "transparent_pixels": 15257,
+                  "unique_colors": 41
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "contact_sheet": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-static-candidates\\rika_static_contact_sheet.png"
+}

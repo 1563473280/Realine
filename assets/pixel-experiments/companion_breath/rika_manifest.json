@@ -1,0 +1,44 @@
+{
+  "job": {
+    "gen_id": "e1cc9dd6-7be1-4f00-bae0-1e868e121bb8",
+    "job_type": "animation",
+    "status": "succeeded",
+    "input_params": {
+      "length": 17,
+      "prompt": "native pixel art companion glyph breathing animation for a calm writing app, quiet human-tech presence, cream graphite silver halo cyan bianchi blue, subtle idle motion, no face, no mascot, no neon, negative: cyberpunk neon, oversaturated glow, kawaii mascot, chibi, anime face, sakura, zen circle, lotus, shrine, monk symbols, corporate 3D icon, glossy vector, soft blur, gradients, photorealism, excessive cuteness, harsh sci-fi HUD, black void background, unreadable tiny text, fake pixel filter",
+      "pixel_size": "128",
+      "motion_type": "idle",
+      "scale_factor": 6,
+      "use_end_image": true
+    },
+    "output_params": null,
+    "created_at": "2026-07-01T12:07:50.827188+00:00",
+    "updated_at": null,
+    "input_images": [
+      {
+        "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/e1cc9dd6-7be1-4f00-bae0-1e868e121bb8/in_0.png",
+        "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/e1cc9dd6-7be1-4f00-bae0-1e868e121bb8/in_0.png"
+      },
+      {
+        "key": "temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/e1cc9dd6-7be1-4f00-bae0-1e868e121bb8/in_1.png",
+        "url": "https://cdn.rika-ai.com/temp/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/e1cc9dd6-7be1-4f00-bae0-1e868e121bb8/in_1.png"
+      }
+    ],
+    "output_images": [
+      {
+        "key": "users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/e1cc9dd6-7be1-4f00-bae0-1e868e121bb8/out_0.png",
+        "url": "https://cdn.rika-ai.com/users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/e1cc9dd6-7be1-4f00-bae0-1e868e121bb8/out_0.png"
+      }
+    ],
+    "persist_images": false,
+    "liked": null,
+    "error": null,
+    "downloaded_outputs": [
+      {
+        "url": "https://cdn.rika-ai.com/users/fbb55974-9646-43cc-8e7e-24c9fd455c7c/gen/e1cc9dd6-7be1-4f00-bae0-1e868e121bb8/out_0.png",
+        "path": "C:\\Users\\ROG\\Desktop\\Marginalia_Project\\assets\\pixel-experiments\\companion_breath\\rika_outputs\\output_1.png",
+        "download": "ok"
+      }
+    ]
+  }
+}

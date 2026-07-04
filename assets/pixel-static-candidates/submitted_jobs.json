@@ -1,0 +1,24 @@
+[
+  {
+    "asset": "format_tab_badge",
+    "endpoint": "generate",
+    "fallback_animation": true,
+    "prompt": "Minimal blank document-format tab badge for a keyboard-first writing app. Small cream tab, graphite edge, four tiny abstract square indicators for different writing modes, halo cyan and bianchi blue used sparingly. No readable letters, no fake UI text, no anime face, no chibi mascot, no cyberpunk neon, no black void background, no gradients, no glossy 3D, no photorealism, no soft blur, no huge outline, no clutter.",
+    "params": {
+      "pixel_size": "128",
+      "style": "Retro",
+      "body_type": null,
+      "domain_color": [
+        "#F8F2E8",
+        "#303437",
+        "#9AAAAB",
+        "#8FEFF2",
+        "#33D6F2"
+      ]
+    },
+    "request_result": {
+      "gen_id": "70615da6-f2f1-4445-b7c8-e2032203a377"
+    },
+    "gen_id": "70615da6-f2f1-4445-b7c8-e2032203a377"
+  }
+]

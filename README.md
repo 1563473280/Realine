@@ -1,5 +1,8 @@
-![Uploading ChatGPT Image 2026年7月4日 21_52_47.png…]()
 # R!line / Realine
+
+<p align="center">
+  <img src="assets/readme/rline-immersive-writing-preview.png" alt="R!line / Realine immersive writing preview" width="100%">
+</p>
 
 一个为沉浸式写作而生的桌面编辑器。
 A desktop writing editor built for immersion, continuity, and keyboard-first creation.
